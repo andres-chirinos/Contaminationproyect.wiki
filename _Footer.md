@@ -1,1 +1,0 @@
-[Contaminationproyect](https://github.com/andres-chirinos/Contaminationproyect) team
